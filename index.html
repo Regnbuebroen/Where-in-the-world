@@ -4,15 +4,29 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <script>
     const theme = localStorage.getItem("theme") || "light"
     document.documentElement.setAttribute("data-theme", theme)
   </script>
-  <link rel="icon" href="/favicon.ico">
+
+  <!-- GitHub Pages 路由恢复 -->
+  <script>
+    const params = new URLSearchParams(window.location.search)
+    const redirect = params.get('__redirect')
+
+    if (redirect && redirect.startsWith('/Where-in-the-world/')) {
+      window.history.replaceState(null, '', redirect)
+    }
+  </script>
+
+  <link rel="icon" href="%BASE_URL%favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;600;800&display=swap" rel="stylesheet">
+
   <title>Where in the world?</title>
+
   <style>
     html {
       background-color: hsl(0, 0%, 99%);

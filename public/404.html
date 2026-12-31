@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecting...</title>
+  <script>
+    const redirect = window.location.pathname
+      + window.location.search
+      + window.location.hash
+
+    window.location.replace(
+      '/Where-in-the-world/?__redirect='
+      + encodeURIComponent(redirect)
+    )
+  </script>
+</head>
+<body>
+</body>
+</html>

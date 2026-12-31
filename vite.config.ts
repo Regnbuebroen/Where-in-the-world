@@ -12,6 +12,7 @@ import Components from 'unplugin-vue-components/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/Where-in-the-world/',
   plugins: [
     vue(),
     vueDevTools(),
