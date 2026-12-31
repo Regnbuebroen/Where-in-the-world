@@ -3,7 +3,7 @@
 </script>
 
 <template>
-    <h1>您访问的页面不存在！</h1>
+    <h1>The page you are trying to access does not exist!</h1>
 </template>
 
 <style lang="scss" scoped>
