@@ -1,6 +1,5 @@
 <script setup lang="ts">
     import countries from '@/assets/data/data.json'
-    // console.log(countries.map(country => (country.topLevelDomain ? country.topLevelDomain?.length>1: 0)))
 
     const searchText = ref('')
     const viewSearchCountry = (keyword: string): void => { searchText.value = keyword }
