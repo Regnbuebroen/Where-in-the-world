@@ -1,0 +1,31 @@
+:root {
+    /* Dark Mode */
+    --dark-elements: hsl(209, 23%, 22%);
+    --dark-background: hsl(207, 26%, 17%);
+
+    /* Light Mode */
+    --light-text: hsl(200, 15%, 8%);
+    --light-input: hsl(0, 0%, 50%);
+    --light-background: hsl(0, 0%, 99%);
+
+    /* Common */
+    --white: hsl(0, 100%, 100%);
+
+    /* Light Theme */
+    --color-header: var(--white);
+    --color-home-background: var(--light-background);
+    --color-detail-background: var(--white);
+    --color-elements: var(--white);
+    --color-text: var(--light-text);
+    --color-input: var(--light-input);
+}
+
+[data-theme="dark"] {
+    /* Dark Theme */
+    --color-header: var(--dark-elements);
+    --color-home-background: var(--dark-background);
+    --color-detail-background: var(--dark-background);
+    --color-elements: var(--dark-elements);
+    --color-text: var(--white);
+    --color-input: var(--white);
+}

@@ -1,0 +1,11 @@
+@use './bootstrap';
+
+.w {
+    width: 1240px;
+    max-width: calc(100% - 48px);
+    margin: 0 auto;
+}
+
+strong {
+    font-weight: 600;
+}
